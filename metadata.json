@@ -1,0 +1,7 @@
+{
+  "name": "pozeprintate.md - Servicii Printare Foto",
+  "description": "Serviciu modern de printare poze premium în Republica Moldova, cu livrare rapidă în 1-2 zile.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
